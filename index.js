@@ -13,10 +13,10 @@ var randomImage2 = "dice" + randomNum2 + ".png";
 document.getElementsByClassName("img2")[0].src = randomImage2;
 
 if(randomNum1 > randomNum2){
-  document.querySelector("h1").innerHTML = " 🚩Player 1 Wins !!!; "
+  document.querySelector("h1").innerHTML = " 🚩Player 1 Wins !!! ";
 }else if (randomNum1  < randomNum2) {
   
-  document.querySelector("h1").innerHTML = "Player 2 Wins !!! 🚩" 
+  document.querySelector("h1").innerHTML = "Player 2 Wins !!! 🚩" ;
 }else{
-  document.querySelector("h1").innerHTML = "Try Again ... "
+  document.querySelector("h1").innerHTML = "Try Again ... ";
 }
